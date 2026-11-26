@@ -1,0 +1,102 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Design */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+}
+
+/* Header Design */
+header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Main Section */
+main {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* Task Box */
+.task-box {
+    background: white;
+    width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.task-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Input Area */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Button */
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+li {
+    background: #f1f5f9;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+
+
+
+/* Task Buttons */
+li button {
+    margin-left: 10px;
+    padding: 7px 12px;
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
